@@ -1,0 +1,13 @@
+@media screen and(max-width: 760){
+    header nav{
+        position:absolute;
+        flex-direction: column;
+        top:50px;
+        background-color: aqua;
+        height: 100vh;
+        width: 25%;
+        left: 0;
+        align-items: center;
+       /* display: none;*/
+    }
+}
